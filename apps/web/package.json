@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --config ../../vite.config.ts",
-    "build": "vite build --config ../../vite.config.ts"
+    "dev": "node init && vite --config ../../vite.config.ts",
+    "build": "node init && vite build --config ../../vite.config.ts"
   },
   "dependencies": {
     "@okxconnect/ui": "^1.9.1",
